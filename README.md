@@ -1,6 +1,6 @@
 # mimo
 
-Public app: https://mimo-tips.railway.app
+Public app: https://mimo-tips.up.railway.app
 
 ## Why we built mimo
 
