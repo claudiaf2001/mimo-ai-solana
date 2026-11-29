@@ -1,0 +1,24 @@
+[package]
+name = "mimo-points"
+version = "0.1.0"
+description = "Mimo points: minted for valid reviews, burned in the shop"
+edition = "2021"
+
+[lib]
+crate-type = ["cdylib", "lib"]
+name = "mimo_points"
+
+[features]
+default = []
+cpi = ["no-entrypoint"]
+no-entrypoint = []
+no-idl = []
+no-log-ix-name = []
+idl-build = ["anchor-lang/idl-build", "anchor-spl/idl-build"]
+custom-heap = []
+custom-panic = []
+anchor-debug = []
+
+[dependencies]
+anchor-lang = { version = "0.32.1", features = ["init-if-needed"] }
+anchor-spl = { version = "0.32.1" }

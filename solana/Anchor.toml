@@ -1,0 +1,22 @@
+[toolchain]
+anchor_version = "0.32.1"
+package_manager = "npm"
+
+[features]
+resolution = true
+skip-lint = false
+
+[programs.localnet]
+mimo_points = "HQ6GREfc4MPH59sSMPV5yxn8aqYEmk1gr1DyDmbwBd3i"
+
+[programs.devnet]
+mimo_points = "HQ6GREfc4MPH59sSMPV5yxn8aqYEmk1gr1DyDmbwBd3i"
+
+# The deploy key is the program's upgrade authority. It stays on this Mac.
+# The server signs with a separate sponsor key (MIMO_SPONSOR_KEYPAIR), see README.md (Solana).
+[provider]
+cluster = "devnet"
+wallet = "~/.config/solana/mimo-devnet.json"
+
+[workspace]
+members = ["programs/*"]
