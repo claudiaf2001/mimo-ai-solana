@@ -1,0 +1,51 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Secrets. Only the two templates are committed.
+.env
+.env.*
+!.env.example
+!.env.app.example
+*.pem
+id.json
+*-keypair.json
+
+# Not part of the public repository
+demo/
+docs/
+scripts/
+.claude/
+
+# Anchor build output. The program keypair is in solana/target/deploy: keep a copy outside the repo.
+solana/target
+solana/.anchor
+solana/test-ledger
+solana/node_modules
+
+# A local validator deployment. The devnet addresses (solana/deployment.devnet.json) are committed.
+solana/deployment.localnet.json
+
+# Demo videos for the live camera (?demo=live). They show a real person: not published.
+public/demo/
